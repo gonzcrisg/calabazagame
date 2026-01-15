@@ -1,0 +1,5 @@
+{
+  "name": "Cazador de Calabazas",
+  "description": "Un juego de arcade donde cazas calabazas bailarinas antes de que lleguen al suelo.",
+  "requestFramePermissions": []
+}
